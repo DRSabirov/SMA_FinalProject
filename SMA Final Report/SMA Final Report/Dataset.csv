@@ -1,0 +1,201 @@
+production_budget_million_usd,week_of_year,theater_count_release,source_material_popularity_score,genre,studio_tier,source_material,is_franchise_sequel,international_release,total_anime_movie_releases
+4.54,10,844,70.9,Fantasy,Mid-Tier,Manga,0,0,10
+17.56,11,497,49.8,Sci-Fi,Mid-Tier,Original,1,0,10
+5.75,31,659,36.8,Fantasy,A-List,Manga,1,1,11
+10.31,48,541,80.9,Fantasy,Independent,Original,0,1,7
+8.4,49,832,47.0,Slice of Life,A-List,Original,0,0,11
+22.03,35,1950,37.7,Slice of Life,A-List,Manga,1,0,19
+5.12,24,828,41.0,Fantasy,A-List,Manga,1,1,13
+5.37,4,567,58.9,Sci-Fi,Mid-Tier,Manga,0,0,9
+5.54,38,840,52.2,Action,A-List,Manga,1,0,14
+0.57,38,442,30.5,Fantasy,Mid-Tier,Manga,0,1,6
+13.49,29,326,56.9,Sci-Fi,Independent,Light Novel,0,1,9
+7.37,9,308,87.3,Sci-Fi,Independent,Manga,1,1,7
+4.41,27,236,60.9,Romance,Mid-Tier,Original,0,1,6
+12.49,28,441,55.0,Romance,A-List,Manga,0,0,14
+6.23,18,172,50.8,Action,Mid-Tier,Original,0,1,7
+4.14,5,1157,76.0,Action,Mid-Tier,Manga,1,0,14
+7.94,10,439,72.1,Slice of Life,Independent,Manga,1,0,10
+7.73,31,681,72.8,Action,Mid-Tier,Original,0,1,10
+8.14,43,528,69.9,Fantasy,A-List,Original,0,1,10
+1.47,26,526,48.6,Action,A-List,Manga,0,0,10
+5.06,34,1100,48.4,Sci-Fi,Independent,Manga,0,0,10
+7.54,9,427,88.3,Romance,Mid-Tier,Original,0,1,8
+15.12,18,1152,76.6,Action,A-List,Manga,0,0,15
+6.25,21,848,21.3,Action,Independent,Game,0,0,7
+12.16,29,1069,44.4,Romance,Independent,Manga,0,1,11
+7.24,26,1035,53.8,Sci-Fi,Independent,Original,1,0,11
+5.48,47,351,38.6,Romance,Mid-Tier,Manga,1,1,8
+12.24,37,1097,52.2,Slice of Life,Mid-Tier,Manga,1,0,14
+15.52,24,352,30.6,Action,Independent,Game,0,0,7
+25.96,51,674,82.6,Slice of Life,A-List,Manga,0,1,11
+14.16,6,818,52.1,Romance,A-List,Manga,1,1,15
+14.58,18,566,19.3,Slice of Life,A-List,Manga,1,1,12
+4.46,16,2008,32.7,Action,A-List,Manga,1,0,21
+5.34,48,652,43.3,Slice of Life,Mid-Tier,Light Novel,0,0,10
+6.53,26,1174,71.2,Action,A-List,Manga,0,1,15
+7.48,14,398,47.7,Slice of Life,Independent,Original,0,1,4
+14.01,45,801,57.3,Action,A-List,Original,0,1,14
+5.34,25,1278,19.3,Romance,Mid-Tier,Light Novel,1,0,14
+12.9,7,426,50.8,Action,Independent,Game,1,1,10
+8.51,38,1355,85.4,Fantasy,Mid-Tier,Original,0,0,13
+15.3,43,578,36.2,Fantasy,A-List,Manga,1,1,11
+14.91,18,302,43.0,Romance,A-List,Game,0,1,9
+4.22,22,801,55.2,Action,Mid-Tier,Manga,0,1,10
+3.0,15,1132,53.6,Slice of Life,Mid-Tier,Original,0,0,13
+4.57,42,313,33.9,Action,Mid-Tier,Manga,0,1,7
+9.16,31,1123,23.5,Romance,A-List,Light Novel,0,1,12
+6.68,26,1275,75.6,Fantasy,Mid-Tier,Manga,1,1,13
+5.32,49,848,36.6,Action,Mid-Tier,Original,1,1,11
+12.73,41,405,65.2,Action,Mid-Tier,Light Novel,0,1,7
+18.92,41,1144,48.4,Fantasy,Mid-Tier,Light Novel,0,0,10
+7.86,41,354,43.8,Fantasy,A-List,Manga,1,1,10
+7.63,10,825,59.6,Action,A-List,Manga,0,0,9
+19.82,10,995,59.3,Slice of Life,Mid-Tier,Light Novel,0,1,13
+9.37,12,322,42.0,Fantasy,Independent,Manga,1,1,8
+7.27,47,501,55.8,Fantasy,A-List,Manga,0,1,11
+4.95,8,382,34.6,Romance,Mid-Tier,Light Novel,0,1,6
+6.68,11,765,67.7,Action,A-List,Light Novel,1,1,14
+5.43,13,867,73.0,Action,A-List,Manga,1,0,15
+13.29,23,910,91.9,Romance,Independent,Light Novel,0,1,8
+8.15,50,1767,49.8,Sci-Fi,Mid-Tier,Original,0,0,11
+8.43,47,429,67.1,Sci-Fi,A-List,Light Novel,1,1,12
+21.1,7,724,31.5,Romance,Independent,Game,0,0,8
+17.57,50,886,31.2,Action,A-List,Original,1,0,15
+9.38,14,483,62.3,Action,A-List,Game,1,1,12
+8.84,50,1076,74.4,Action,A-List,Manga,1,0,18
+15.45,44,1043,63.1,Fantasy,Mid-Tier,Light Novel,0,0,11
+5.62,36,1036,76.7,Romance,Mid-Tier,Manga,1,0,13
+8.36,33,1845,55.4,Action,A-List,Light Novel,0,1,17
+2.71,22,676,72.5,Sci-Fi,Mid-Tier,Manga,0,1,9
+5.39,52,1440,40.7,Romance,A-List,Original,0,0,14
+5.2,5,553,62.2,Sci-Fi,Mid-Tier,Original,1,1,12
+9.52,14,681,51.9,Action,Mid-Tier,Manga,0,0,9
+9.66,49,661,21.7,Action,Mid-Tier,Manga,0,1,10
+1.98,48,2320,63.4,Fantasy,Mid-Tier,Manga,0,1,18
+11.03,52,305,14.2,Sci-Fi,Independent,Light Novel,0,1,3
+19.62,43,718,56.8,Romance,A-List,Light Novel,0,1,11
+18.97,16,1112,72.0,Romance,A-List,Original,1,0,14
+11.64,43,923,50.2,Fantasy,Independent,Manga,1,0,12
+5.15,3,718,35.0,Action,Mid-Tier,Manga,1,1,11
+7.28,51,358,41.9,Fantasy,Mid-Tier,Original,0,1,7
+10.54,4,427,41.5,Sci-Fi,Mid-Tier,Light Novel,0,0,7
+4.14,52,680,59.3,Action,A-List,Manga,1,1,14
+11.38,20,617,64.1,Fantasy,Mid-Tier,Original,0,0,11
+2.87,24,1457,20.9,Sci-Fi,Mid-Tier,Manga,1,0,14
+6.07,50,202,51.4,Action,Mid-Tier,Original,1,1,9
+7.98,32,729,64.8,Romance,Mid-Tier,Manga,0,0,10
+13.29,23,910,91.9,Romance,Independent,Light Novel,0,1,8
+2.29,39,926,59.2,Fantasy,Independent,Manga,0,0,9
+4.23,49,1096,26.7,Fantasy,Mid-Tier,Manga,0,0,10
+12.68,42,402,60.4,Romance,Independent,Light Novel,1,0,10
+20.79,12,990,63.5,Romance,A-List,Light Novel,0,0,14
+9.84,23,862,65.4,Romance,A-List,Game,1,1,13
+2.97,17,1070,67.4,Slice of Life,Independent,Original,0,0,9
+13.67,27,611,46.9,Romance,A-List,Manga,0,1,10
+5.5,5,1301,74.0,Fantasy,A-List,Light Novel,0,1,17
+6.3,38,310,86.4,Action,Independent,Light Novel,0,1,6
+9.66,3,577,53.0,Action,A-List,Light Novel,0,1,10
+9.18,22,156,75.0,Slice of Life,A-List,Light Novel,1,0,10
+25.32,29,1019,68.1,Fantasy,A-List,Manga,1,1,18
+9.66,23,1010,44.2,Fantasy,Mid-Tier,Manga,0,1,10
+18.7,3,823,37.9,Sci-Fi,A-List,Manga,0,1,15
+18.8,52,1325,23.5,Sci-Fi,Independent,Game,0,1,11
+7.64,26,478,62.8,Action,A-List,Game,0,1,10
+27.94,28,316,64.5,Slice of Life,Mid-Tier,Manga,1,0,10
+14.32,51,1011,31.0,Fantasy,A-List,Original,0,1,13
+21.72,32,226,72.9,Action,Mid-Tier,Manga,1,1,8
+11.84,50,457,58.0,Sci-Fi,Mid-Tier,Light Novel,1,1,9
+4.54,1,544,85.2,Romance,Independent,Light Novel,0,1,5
+4.55,20,424,68.8,Action,A-List,Manga,0,0,8
+1.82,4,489,31.6,Slice of Life,A-List,Manga,0,0,8
+14.23,13,1224,41.3,Action,Independent,Manga,0,1,8
+9.09,22,605,69.5,Fantasy,Independent,Light Novel,0,0,9
+6.54,17,699,76.6,Fantasy,Mid-Tier,Light Novel,0,1,11
+4.23,26,1031,71.0,Romance,Mid-Tier,Light Novel,1,0,13
+18.08,15,580,58.9,Sci-Fi,Mid-Tier,Original,1,0,13
+6.11,47,982,37.9,Romance,Independent,Light Novel,1,1,11
+22.51,25,617,56.4,Action,Mid-Tier,Light Novel,0,0,10
+6.25,37,582,44.2,Romance,Mid-Tier,Light Novel,1,0,11
+10.51,6,611,48.1,Sci-Fi,Mid-Tier,Game,0,1,9
+7.17,12,532,53.5,Action,Independent,Manga,0,1,8
+4.9,23,662,37.5,Sci-Fi,Mid-Tier,Light Novel,1,1,11
+19.84,37,704,48.7,Romance,Independent,Game,1,0,11
+13.44,17,804,43.1,Fantasy,Mid-Tier,Original,0,0,10
+9.71,44,942,25.9,Romance,Mid-Tier,Light Novel,1,1,11
+12.61,39,482,69.9,Action,A-List,Original,0,0,12
+4.54,1,544,85.2,Romance,Independent,Light Novel,0,1,5
+14.8,1,445,68.0,Fantasy,A-List,Manga,0,0,8
+4.24,19,548,78.8,Slice of Life,Independent,Light Novel,0,0,9
+11.31,29,1094,46.6,Action,Independent,Manga,0,0,10
+1.92,23,718,29.8,Sci-Fi,Mid-Tier,Light Novel,1,1,12
+6.96,36,294,58.7,Action,Mid-Tier,Light Novel,0,1,8
+6.27,46,1150,29.4,Romance,A-List,Light Novel,0,1,15
+21.77,47,522,57.5,Sci-Fi,A-List,Game,1,1,14
+9.45,45,461,38.3,Fantasy,Mid-Tier,Manga,0,1,6
+10.3,9,366,67.1,Sci-Fi,Mid-Tier,Original,1,0,10
+4.1,15,290,58.9,Slice of Life,Mid-Tier,Game,0,1,4
+13.5,9,206,56.8,Sci-Fi,A-List,Game,0,0,10
+11.45,8,1184,63.3,Action,Independent,Manga,0,1,11
+7.75,16,327,41.4,Sci-Fi,A-List,Manga,0,1,11
+4.96,33,609,78.7,Action,Independent,Manga,1,1,10
+18.35,12,538,56.5,Action,Mid-Tier,Original,0,1,8
+6.16,24,842,65.6,Slice of Life,Independent,Manga,0,0,9
+3.71,7,307,100.0,Action,Independent,Original,0,0,6
+11.81,10,818,63.2,Fantasy,A-List,Manga,1,1,16
+9.45,45,461,38.3,Fantasy,Mid-Tier,Manga,0,1,6
+10.77,8,585,37.6,Romance,Independent,Light Novel,0,1,7
+12.34,19,383,71.2,Slice of Life,Mid-Tier,Original,0,1,8
+11.45,19,332,36.2,Action,A-List,Light Novel,0,1,9
+20.08,33,943,58.5,Fantasy,Independent,Original,1,1,13
+29.19,6,271,32.4,Sci-Fi,Independent,Light Novel,0,1,3
+11.22,31,113,64.6,Fantasy,A-List,Light Novel,1,1,10
+17.32,41,650,68.1,Action,Mid-Tier,Light Novel,1,1,13
+1.53,32,488,89.7,Sci-Fi,A-List,Light Novel,0,0,8
+13.46,38,1969,95.1,Action,Mid-Tier,Manga,1,1,21
+5.13,42,880,12.0,Romance,Mid-Tier,Original,0,1,9
+19.98,17,615,90.8,Sci-Fi,A-List,Manga,1,1,17
+10.81,30,975,64.8,Action,Mid-Tier,Game,0,0,9
+15.46,17,818,74.4,Romance,Independent,Light Novel,0,1,12
+9.7,46,792,57.0,Fantasy,A-List,Manga,0,0,10
+25.58,13,832,35.9,Sci-Fi,Independent,Original,0,0,7
+16.71,2,579,31.3,Fantasy,Mid-Tier,Light Novel,1,0,11
+12.59,39,684,28.6,Sci-Fi,Mid-Tier,Light Novel,1,1,11
+6.79,46,1012,66.8,Fantasy,Independent,Manga,1,0,14
+3.46,21,1457,55.0,Action,A-List,Manga,0,1,15
+2.78,33,440,62.8,Romance,Independent,Game,0,0,5
+9.41,41,699,68.0,Action,Mid-Tier,Original,0,0,10
+2.73,39,447,68.3,Romance,Independent,Light Novel,1,1,8
+48.32,22,712,51.7,Action,Independent,Original,0,0,11
+17.01,50,399,100.0,Sci-Fi,A-List,Original,0,0,12
+7.69,33,791,62.2,Fantasy,A-List,Original,0,0,13
+11.59,43,409,65.7,Romance,Independent,Light Novel,1,1,8
+7.84,4,2118,62.5,Romance,Independent,Original,1,1,18
+19.18,29,828,57.0,Fantasy,Independent,Manga,0,1,10
+3.26,25,351,51.9,Fantasy,Independent,Light Novel,0,1,4
+2.68,29,1570,49.9,Action,Mid-Tier,Manga,1,0,15
+1.2,6,1774,76.9,Romance,Independent,Light Novel,1,1,15
+10.05,9,407,17.3,Action,Mid-Tier,Manga,0,0,8
+2.02,31,467,86.5,Action,Independent,Original,0,0,6
+5.15,1,408,48.7,Romance,A-List,Manga,1,0,14
+1.43,49,615,65.3,Fantasy,Mid-Tier,Light Novel,1,1,13
+8.19,25,670,45.1,Fantasy,Independent,Original,0,1,7
+8.96,22,1263,40.1,Action,Mid-Tier,Light Novel,0,0,11
+5.53,14,667,52.1,Action,Independent,Light Novel,0,0,8
+9.5,48,1195,46.6,Fantasy,Independent,Manga,1,1,11
+6.09,3,787,45.1,Fantasy,A-List,Original,0,0,9
+6.14,36,872,68.6,Sci-Fi,A-List,Manga,0,1,12
+8.94,31,322,100.0,Romance,Independent,Light Novel,1,1,9
+17.45,9,836,100.0,Fantasy,Mid-Tier,Light Novel,0,1,12
+6.59,12,1087,57.0,Romance,Independent,Game,0,1,10
+18.28,17,754,34.4,Romance,Mid-Tier,Light Novel,1,0,13
+4.1,26,360,44.7,Sci-Fi,Mid-Tier,Light Novel,0,1,7
+4.65,23,2634,51.0,Fantasy,Independent,Light Novel,0,1,18
+9.77,52,1311,40.1,Fantasy,A-List,Light Novel,1,0,14
+8.23,46,1099,44.2,Sci-Fi,Independent,Manga,0,1,10
+2.75,15,713,69.9,Action,Mid-Tier,Original,1,1,13
+3.79,47,796,88.7,Slice of Life,A-List,Manga,0,1,12
+20.01,7,191,48.2,Action,Mid-Tier,Game,0,0,7
+20.83,16,478,54.5,Action,Independent,Manga,0,0,7
+6.93,42,625,80.0,Action,A-List,Light Novel,0,0,12
+22.2,23,857,84.5,Fantasy,Mid-Tier,Original,1,0,14
